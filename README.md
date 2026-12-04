@@ -16,6 +16,10 @@ To write a PYTHON program for socket for HTTP for web page upload and download
 6.Stop the program
 <BR>
 ## Program 
-## OUTPUT
-## Result
-Thus the socket for HTTP for web page upload and download created and Executed
+CLIENT
+```
+import socket
+s = socket.socket()
+s.connect(("localhost", 1234))
+request = "GET / HTTP/1.1\r\nHost: localhost\r\n\r\n"
+s.sendall(request.encode())
