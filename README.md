@@ -62,11 +62,11 @@ else:
 s.close()
 ```
 ## OUTPUT
-server.py:
-<img width="1907" height="1078" alt="Screenshot 2026-12-01 134625" src="https://github.com/user-attachments/assets/3b19b50e-ddc9-40d2-9d96-3c690844d98d" />
+<img width="1837" height="952" alt="Screenshot 2026-12-03 110402" src="https://github.com/user-attachments/assets/e6f7d674-500c-40a3-9e1d-2a8958cc31ab" />
 
-client.py:
-<img width="1917" height="1076" alt="Screenshot 2026-12-01 134605" src="https://github.com/user-attachments/assets/f167f7e7-177c-46f2-8a67-7c86b0bc9614" />
+<img width="1877" height="503" alt="Screenshot 2026-12-03 110418" src="https://github.com/user-attachments/assets/73dcffa2-eb3c-4abe-9a26-32792cf48659" />
+
+<img width="807" height="464" alt="Screenshot 2026-12-03 110341" src="https://github.com/user-attachments/assets/56a8e3ac-d2d1-49bc-9147-7373203b7887" />
 
 ## Result
 Thus the socket for HTTP for web page upload and download created and Executed
